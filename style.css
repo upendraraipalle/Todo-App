@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+}
+
+.container{
+    width:90%;
+    max-width: 400px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+    font-size:16px;
+}
+
+button{
+    background-color:lightgreen;
+    padding:6px 10px;
+    border: 1px solid black;
+    border-radius: 6px;
+    margin-left: 5px;
+    cursor:pointer;
+}
+
+.edit-btn{
+    background-color: yellow;
+}
+
+.delete-btn{
+    background-color: red;
+}
+
+.edit-btn:hover{
+    opacity: 0.8;
+}
+
+.delete-btn:hover{
+    opacity: 0.8;
+}
+
+button:hover{
+    opacity: 0.6;
+}
+
+ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.completed {
+    text-decoration:line-through ;
+    opacity: 0.7;
+    color:palevioletred;
+}
+
+#todoInput{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#searchInput{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+li{
+   display: flex;
+   justify-content:space-between;
+   align-items: center;
+   padding: 7px;
+   margin: 7px 0;
+   background-color: beige;
+   border: 1px solid black;
+   border-radius: 6px; 
+   list-style: none;
+}
+
+li span{
+    flex: 1;
+    word-break: break-all;
+}
+
+@media (max-width: 500px){
+
+    .input-section{
+        flex-direction: column;
+    }
+
+    #todoInput,
+    #addBtn{
+        width: 100%;
+    }
+
+}
